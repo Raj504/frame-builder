@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --brand-green: #0b6839;
+  --brand-green-dark: #063a20;
+  --brand-yellow: #fee101;
+  --brand-pink: #ff0080;
+  --brand-cream: #fffbe8;
+}
+
+@theme inline {
+  --font-mono: var(--font-victor-mono);
+  --color-brand-green: var(--brand-green);
+  --color-brand-green-dark: var(--brand-green-dark);
+  --color-brand-yellow: var(--brand-yellow);
+  --color-brand-pink: var(--brand-pink);
+  --color-brand-cream: var(--brand-cream);
+}
+
+body {
+  font-family: var(--font-victor-mono), "Courier New", monospace;
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(255, 251, 232, 0.08) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(255, 251, 232, 0.25);
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--brand-yellow);
+  border: 2px solid var(--brand-green-dark);
+  cursor: pointer;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--brand-yellow);
+  border: 2px solid var(--brand-green-dark);
+  cursor: pointer;
+}
